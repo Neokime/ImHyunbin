@@ -19,17 +19,4 @@ public class AdminController {
         return "redirect:/admin/notice/list";
     }
 
-    @GetMapping("/notice/list")
-    public void noticeList(){
-    }
-
-    @GetMapping("/notice/register")
-    public void noticeRegisterGet(){
-    }
-
-    @GetMapping("/notice/view")
-    public void view(){
-
-    }
-
 }
